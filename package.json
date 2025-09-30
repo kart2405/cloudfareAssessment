@@ -1,0 +1,23 @@
+{
+  "name": "agents-starter",
+  "version": "1.0.0",
+  "description": "A Cloudflare Agents SDK starter project",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "start": "wrangler dev"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  },
+  "keywords": [
+    "cloudflare",
+    "agents",
+    "ai",
+    "durable-objects"
+  ],
+  "author": "",
+  "license": "MIT"
+}

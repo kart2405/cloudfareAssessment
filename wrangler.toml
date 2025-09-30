@@ -1,0 +1,12 @@
+name = "agents-starter"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+[durable_objects]
+bindings = [
+  { name = "ChatAgent", class_name = "ChatAgent" }
+]
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["ChatAgent"]
